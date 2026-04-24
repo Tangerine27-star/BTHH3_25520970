@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1777041871 source:c:\users\admin\onedrive\máy tính\bt2_bthh3\src\diem.cpp
+	"../include/Diem.h"
+
+1777042241 c:\users\admin\onedrive\máy tính\bt2_bthh3\include\diem.h
+	<iostream>
+
+1777041871 source:c:\users\admin\onedrive\máy tính\bt2_bthh3\src\main.cpp
+	<iostream>
+	"../include/DaGiac.h"
+
+1777042312 c:\users\admin\onedrive\máy tính\bt2_bthh3\include\dagiac.h
+	<iostream>
+	"../include/Diem.h"
+
+1777042386 source:c:\users\admin\onedrive\máy tính\bt2_bthh3\src\dagiac.cpp
+	"../include/DaGiac.h"
+	"../include/Diem.h"
+	<algorithm>
+	<cmath>
+

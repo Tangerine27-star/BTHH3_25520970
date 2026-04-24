@@ -1,0 +1,35 @@
+# depslib dependency file v1.0
+1776778378 source:c:\users\admin\onedrive\máy tính\b-i-t-p-\bt3_btth2\bt8_btt3\main.cpp
+	"../include/NhanVienSX.h"
+	<bits/stdc++.h>
+
+1776779678 c:\users\admin\onedrive\máy tính\b-i-t-p-\bt3_btth2\bt8_btt3\include\nhanviensx.h
+	"../include/ThongTinNV.h"
+
+1776781051 c:\users\admin\onedrive\máy tính\b-i-t-p-\bt3_btth2\bt8_btt3\include\thongtinnv.h
+	<bits/stdc++.h>
+
+1776781142 source:c:\users\admin\onedrive\máy tính\b-i-t-p-\bt3_btth2\bt8_btt3\src\nhanviensx.cpp
+	"../include/NhanVienSX.h"
+	"../include/ThongTinNV.h"
+	<bits/stdc++.h>
+
+1776781100 source:c:\users\admin\onedrive\máy tính\b-i-t-p-\bt3_btth2\bt8_btt3\src\thongtinnv.cpp
+	"../include/ThongTinNV.h"
+	<bits/stdc++.h>
+
+1776877938 source:c:\users\admin\onedrive\máy tính\bt8_bthh3\src\main.cpp
+	"../include/NhanVienSX.h"
+	<bits/stdc++.h>
+
+1776779678 c:\users\admin\onedrive\máy tính\bt8_bthh3\include\nhanviensx.h
+	"../include/ThongTinNV.h"
+
+1776781051 c:\users\admin\onedrive\máy tính\bt8_bthh3\include\thongtinnv.h
+	<bits/stdc++.h>
+
+1777046627 source:c:\users\admin\onedrive\máy tính\bt8_bthh3\src\nhanviensx.cpp
+	"../include/NhanVienSX.h"
+	"../include/ThongTinNV.h"
+	<bits/stdc++.h>
+

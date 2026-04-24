@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1777030560 source:c:\users\admin\onedrive\máy tính\bt5_bthh3\src\main.cpp
+	"../include/DaThuc.h"
+	<iostream>
+
+1777026918 c:\users\admin\onedrive\máy tính\bt5_bthh3\include\dathuc.h
+	"../include/HeSo.h"
+
+1777026698 c:\users\admin\onedrive\máy tính\bt5_bthh3\include\heso.h
+
+1777031307 source:c:\users\admin\onedrive\máy tính\bt5_bthh3\src\heso.cpp
+	"../include/HeSo.h"
+	<cmath>
+	<iostream>
+
+1777031136 source:c:\users\admin\onedrive\máy tính\bt5_bthh3\src\dathuc.cpp
+	"../include/DaThuc.h"
+	"../include/HeSo.h"
+	<cmath>
+	<iostream>
+

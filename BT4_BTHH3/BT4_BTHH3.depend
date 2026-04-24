@@ -1,0 +1,20 @@
+# depslib dependency file v1.0
+1776759769 source:c:\users\admin\onedrive\máy tính\bt4_bthh3\src\phantu.cpp
+	"../include/PhanTu.h"
+	<iostream>
+
+1776759346 c:\users\admin\onedrive\máy tính\bt4_bthh3\include\phantu.h
+
+1776993567 source:c:\users\admin\onedrive\máy tính\bt4_bthh3\main.cpp
+	<iostream>
+	"../include/Array.h"
+
+1776876830 c:\users\admin\onedrive\máy tính\bt4_bthh3\include\array.h
+	"../include/PhanTu.h"
+	<iostream>
+
+1776759870 source:c:\users\admin\onedrive\máy tính\bt4_bthh3\src\array.cpp
+	"../include/Array.h"
+	"../include/PhanTu.h"
+	<bits/stdc++.h>
+
